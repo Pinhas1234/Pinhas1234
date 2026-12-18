@@ -1,7 +1,7 @@
 <html>
 <body>
 
-![Pinhas GitHub stats](https://github-readme-stats.vercel.app/api?username=Pinhas1234&show_icons=true&theme=github_dark&count_private=true)
+
  
 ## Stack
  
@@ -18,7 +18,7 @@
  
 ## Estatísticas
  
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Pinhas1234&show_icons=true&theme=tokyonight&hide_border=true" />
+![Pinhas GitHub stats](https://github-readme-stats.vercel.app/api?username=Pinhas1234&show_icons=true&theme=github_dark&count_private=true)
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pinhas1234&layout=compact&theme=tokyonight&hide_border=true" />
  
 ## Contacto
