@@ -19,6 +19,7 @@
 ## Estatísticas
  
 ![Pinhas GitHub stats](https://github-readme-stats.vercel.app/api?username=Pinhas1234&show_icons=true&theme=github_dark&count_private=true)
+<br>
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pinhas1234&layout=compact&theme=tokyonight&hide_border=true" />
  
 ## Contacto
